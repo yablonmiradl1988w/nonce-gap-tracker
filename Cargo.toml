@@ -1,0 +1,9 @@
+[package]
+name = "nonce-gap-tracker"
+version = "0.1.0"
+edition = "2021"
+authors = ["yablonmiradl1988w"]
+license = "MIT"
+description = "Reports sequential nonce gaps in JSONL transaction logs for one account"
+
+[dependencies]
